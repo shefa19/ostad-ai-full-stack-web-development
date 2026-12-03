@@ -9,9 +9,9 @@ setTimeout(() => {
   console.log("Timeout completed");
 }, 2000);
 
-setInterval(() => {
+/* setInterval(() => {
   console.log("Interval running every second");
-}, 1000);
+}, 1000); */
 
 console.log(process.argv);
 

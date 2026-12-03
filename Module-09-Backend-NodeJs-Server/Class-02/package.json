@@ -1,0 +1,20 @@
+{
+  "name": "myproject",
+  "version": "1.0.0",
+  "description": "this is my prject",
+  "homepage": "https://github.com/shefa19/ostad-ai-full-stack-web-development#readme",
+  "bugs": {
+    "url": "https://github.com/shefa19/ostad-ai-full-stack-web-development/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shefa19/ostad-ai-full-stack-web-development.git"
+  },
+  "license": "ISC",
+  "author": "Shefaul Islam Shefa",
+  "type": "commonjs",
+  "main": "project.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
